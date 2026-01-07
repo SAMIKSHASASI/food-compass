@@ -1,0 +1,118 @@
+.main {
+    min-height: 100vh;
+    padding-bottom: 80px;
+}
+
+.heroWrapper {
+    position: relative;
+    height: 400px;
+    width: 100%;
+}
+
+.heroImage {
+    object-fit: cover;
+}
+
+.heroOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(15, 23, 42, 0.3), var(--background));
+}
+
+.heroContent {
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 40px;
+    z-index: 1;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.meta {
+    font-size: 1.125rem;
+    color: #e2e8f0;
+    margin-bottom: 24px;
+}
+
+.badges {
+    display: flex;
+    gap: 12px;
+}
+
+.rating {
+    background: #16a34a;
+    color: white;
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+}
+
+.infoBadge {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(4px);
+    padding: 4px 12px;
+    border-radius: var(--radius-sm);
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.menuTitle {
+    font-size: 1.5rem;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.sidebar {
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+}
+
+.orderCard {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-md);
+    padding: 24px;
+    text-align: center;
+}
+
+.orderCard h3 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+}
+
+.orderCard p {
+    color: var(--secondary);
+    font-size: 0.875rem;
+    margin-bottom: 24px;
+}
+
+.orderButton {
+    width: 100%;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+}

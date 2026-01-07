@@ -1,0 +1,58 @@
+.section {
+  padding: 80px 20px;
+}
+
+.sectionHeader {
+  margin-bottom: 40px;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.sectionSubtitle {
+  color: var(--secondary);
+  font-size: 1.125rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+.collections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.collectionCard {
+  background: linear-gradient(135deg, #f97316, #db2777);
+  border-radius: var(--radius-md);
+  padding: 40px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.collectionCard:hover {
+  transform: scale(1.02);
+}
+
+.collectionCard h3 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.collectionCard p {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .collections {
+    grid-template-columns: 1fr;
+  }
+}
